@@ -1,2 +1,2 @@
 # amanlocal
-i am aman
+i am aman.
